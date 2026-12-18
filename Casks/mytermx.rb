@@ -1,9 +1,9 @@
 cask "mytermx" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "12010fab82203361c0d7afee4d10f9a17a0ca2b288e215b906bfbb3daa02d817",
-         intel: "3f5a72b92e657ca6271718c973b5358d77134d0b475a2d8b4f24143d747043c7"
+  version "0.5.1"
+  sha256 arm:   "9f3f00012d7ba0de3e83206a8f0b9fa2fc357ea08049a88ffa31acb257eeb9a8",
+         intel: "45c7071b12c562f040b6ddd1a5c737cdeea72ad225427277bf9f8fb21813d206"
 
   url "https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v#{version}/MyTermX_#{version}_#{arch}.dmg"
   name "MyTermX"
